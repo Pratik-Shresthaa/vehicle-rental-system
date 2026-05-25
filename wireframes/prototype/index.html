@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hyrox Rental Wireframe Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="brand">Hyrox Rental</div>
+    <nav><a href="#public">Public</a><a href="#auth">Authentication</a><a href="#customer">Customer Dashboard</a><a href="#admin">Admin Dashboard</a><a href="#company">Company Dashboard</a><a href="#agent">Agent Dashboard</a><a href="#payments">Payments</a><a href="#mobile">Mobile</a></nav>
+  </header>
+  <main>
+    <section class="intro">
+      <p>Clickable low-fidelity prototype</p>
+      <h1>Hyrox Rental Wireframes</h1>
+      <span>Public browsing, authentication, customer, admin, company, agent, and payment flows.</span>
+    </section>
+    
+    <section id="public" class="group">
+      <div class="section-head">
+        <p>Public</p>
+        <h2>Public Wireframes</h2>
+      </div>
+      <div class="screen-grid">
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Home</h3>
+            <p>Landing page with browse call-to-action and website rating</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>hero</b>
+                  <strong>Hyrox Rental hero</strong>
+                  <span>Tagline, primary Browse vehicles CTA, secondary auth links</span>
+                </div>
+              
+                <div class="block">
+                  <b>cards</b>
+                  <strong>Feature cards</strong>
+                  <span>Easy booking, verified companies, flexible options</span>
+                </div>
+              
+                <div class="block">
+                  <b>panel</b>
+                  <strong>Website rating</strong>
+                  <span>Average customer feedback summary</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Available Vehicles</h3>
+            <p>Search, filters, result count, vehicle card grid</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>filters</b>
+                  <strong>Search filters</strong>
+                  <span>Keyword, dates, category, type, min/max price</span>
+                </div>
+              
+                <div class="block">
+                  <b>cards</b>
+                  <strong>Vehicle results</strong>
+                  <span>Image, rating, company/location, prices, View CTA</span>
+                </div>
+              
+                <div class="block">
+                  <b>empty</b>
+                  <strong>No results state</strong>
+                  <span>Shown when filters return no matching vehicles</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Vehicle Detail</h3>
+            <p>Vehicle overview, booking request, availability and reviews</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>media</b>
+                  <strong>Vehicle image/details</strong>
+                  <span>Status, name, ratings, prices, company, location</span>
+                </div>
+              
+                <div class="block">
+                  <b>form</b>
+                  <strong>Book this vehicle</strong>
+                  <span>Dates, with-driver toggle, documents, terms, availability</span>
+                </div>
+              
+                <div class="block">
+                  <b>panel</b>
+                  <strong>Maintenance blackout</strong>
+                  <span>Blocked date ranges for the vehicle</span>
+                </div>
+              
+                <div class="block">
+                  <b>cards</b>
+                  <strong>Customer reviews</strong>
+                  <span>Published reviews and ratings</span>
+                </div>
+              
+            </div>
+          </article>
+        
+      </div>
+    </section>
+  
+    <section id="auth" class="group">
+      <div class="section-head">
+        <p>Authentication</p>
+        <h2>Authentication Wireframes</h2>
+      </div>
+      <div class="screen-grid">
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Login</h3>
+            <p>Email or phone login</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>form</b>
+                  <strong>Login form</strong>
+                  <span>Logo, login field, password, forgot password, register link</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Create Account</h3>
+            <p>Role-aware registration</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>form</b>
+                  <strong>Register form</strong>
+                  <span>Name, email, phone, role, company name when role is company, passwords</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Verify OTP</h3>
+            <p>Email verification step</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>form</b>
+                  <strong>OTP form</strong>
+                  <span>OTP input, Verify CTA, Resend OTP CTA</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Forgot Password</h3>
+            <p>Start password reset</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>form</b>
+                  <strong>Reset request</strong>
+                  <span>Email or phone input, Send reset OTP CTA</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Reset Password</h3>
+            <p>Complete password reset</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>form</b>
+                  <strong>New password form</strong>
+                  <span>OTP, new password, confirm password</span>
+                </div>
+              
+            </div>
+          </article>
+        
+      </div>
+    </section>
+  
+    <section id="customer" class="group">
+      <div class="section-head">
+        <p>Customer Dashboard</p>
+        <h2>Customer Dashboard Wireframes</h2>
+      </div>
+      <div class="screen-grid">
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Customer Overview</h3>
+            <p>Metrics and latest rental requests</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>tabs</b>
+                  <strong>Dashboard tabs</strong>
+                  <span>Overview, My bookings, Reviews, Notifications</span>
+                </div>
+              
+                <div class="block">
+                  <b>metrics</b>
+                  <strong>Metric cards</strong>
+                  <span>Bookings, active trips, pending requests, unread notices</span>
+                </div>
+              
+                <div class="block">
+                  <b>cards</b>
+                  <strong>Booking overview</strong>
+                  <span>Recent booking summary cards and Manage bookings CTA</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>My Bookings</h3>
+            <p>Manage active and historical bookings</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>list</b>
+                  <strong>Booking rows</strong>
+                  <span>Vehicle, dates, status, payment status, driver mode</span>
+                </div>
+              
+                <div class="block">
+                  <b>actions</b>
+                  <strong>Booking actions</strong>
+                  <span>Continue Stripe, Khalti, payment status, extend, change, cancel</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Reviews</h3>
+            <p>Trip reviews and website rating</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>cards</b>
+                  <strong>Eligible trip reviews</strong>
+                  <span>Rating and comment form after paid completed trips</span>
+                </div>
+              
+                <div class="block">
+                  <b>cards</b>
+                  <strong>Submitted reviews</strong>
+                  <span>Vehicle reviews already posted</span>
+                </div>
+              
+                <div class="block">
+                  <b>form</b>
+                  <strong>Rate Hyrox Rental</strong>
+                  <span>One website/service rating per user</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Notifications</h3>
+            <p>Booking, payment and reminder updates</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>actions</b>
+                  <strong>Bulk action</strong>
+                  <span>Mark all read</span>
+                </div>
+              
+                <div class="block">
+                  <b>list</b>
+                  <strong>Notification cards</strong>
+                  <span>Unread/read badge, timestamp, type, individual mark read</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Payment History</h3>
+            <p>Customer payments table</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>table</b>
+                  <strong>Payments table</strong>
+                  <span>Transaction, booking, amount, provider, status, View CTA</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Payment Status</h3>
+            <p>Provider status summary and next actions</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>panel</b>
+                  <strong>Status panel</strong>
+                  <span>Provider, amount, booking details, retry/continue actions</span>
+                </div>
+              
+            </div>
+          </article>
+        
+      </div>
+    </section>
+  
+    <section id="admin" class="group">
+      <div class="section-head">
+        <p>Admin Dashboard</p>
+        <h2>Admin Dashboard Wireframes</h2>
+      </div>
+      <div class="screen-grid">
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Admin Analytics</h3>
+            <p>Platform-wide metrics and ratings</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>tabs</b>
+                  <strong>Admin tabs</strong>
+                  <span>Analytics, All bookings, Revenue, Companies</span>
+                </div>
+              
+                <div class="block">
+                  <b>metrics</b>
+                  <strong>Platform metrics</strong>
+                  <span>Users, companies, bookings, paid revenue</span>
+                </div>
+              
+                <div class="block">
+                  <b>chart</b>
+                  <strong>Analytics chart</strong>
+                  <span>Bookings and revenue bars</span>
+                </div>
+              
+                <div class="block">
+                  <b>cards</b>
+                  <strong>Website ratings</strong>
+                  <span>Recent site reviews</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>All Bookings</h3>
+            <p>Search, filter, modify or cancel bookings</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>filters</b>
+                  <strong>Admin booking filter</strong>
+                  <span>Keyword, status, payment status, dates</span>
+                </div>
+              
+                <div class="block">
+                  <b>table</b>
+                  <strong>Editable bookings</strong>
+                  <span>User, vehicle, dates, status, payment, save/cancel controls</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Monthly Revenue</h3>
+            <p>Paid booking revenue by month</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>filters</b>
+                  <strong>Month filter</strong>
+                  <span>Month picker and Apply CTA</span>
+                </div>
+              
+                <div class="block">
+                  <b>chart</b>
+                  <strong>Revenue bars</strong>
+                  <span>Paid bookings only</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Company Approval Requests</h3>
+            <p>Approve or reject company create/update/delete requests</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>table</b>
+                  <strong>Approval table</strong>
+                  <span>Company, request type, submitted data, status, Approve/Reject</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Companies</h3>
+            <p>Company account management</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>table</b>
+                  <strong>Company table</strong>
+                  <span>Name, contact, status, Delete/deactivate action</span>
+                </div>
+              
+            </div>
+          </article>
+        
+      </div>
+    </section>
+  
+    <section id="company" class="group">
+      <div class="section-head">
+        <p>Company Dashboard</p>
+        <h2>Company Dashboard Wireframes</h2>
+      </div>
+      <div class="screen-grid">
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Company Overview</h3>
+            <p>Fleet, agents, bookings and revenue snapshot</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>tabs</b>
+                  <strong>Company tabs</strong>
+                  <span>Overview, Bookings, Revenue, Maintenance</span>
+                </div>
+              
+                <div class="block">
+                  <b>metrics</b>
+                  <strong>Company metrics</strong>
+                  <span>Vehicles, agents, bookings, monthly paid revenue</span>
+                </div>
+              
+                <div class="block">
+                  <b>form</b>
+                  <strong>Company profile</strong>
+                  <span>Send update request</span>
+                </div>
+              
+                <div class="block">
+                  <b>form</b>
+                  <strong>Add agent</strong>
+                  <span>Create agent account</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Manage Agents</h3>
+            <p>Company agent list</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>table</b>
+                  <strong>Agents table</strong>
+                  <span>Name, email, phone, save edits, delete</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Company Vehicles</h3>
+            <p>Fleet summary for the company</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>table</b>
+                  <strong>Vehicle summary</strong>
+                  <span>Vehicle, category, type, location, status, prices</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Company Bookings</h3>
+            <p>Company-level customer bookings</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>table</b>
+                  <strong>Bookings table</strong>
+                  <span>Customer, vehicle, dates, status, payment status</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Company Revenue</h3>
+            <p>Paid bookings for the company</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>filters</b>
+                  <strong>Month filter</strong>
+                  <span>Month picker and Apply CTA</span>
+                </div>
+              
+                <div class="block">
+                  <b>chart</b>
+                  <strong>Revenue bars</strong>
+                  <span>Paid company bookings</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Company Maintenance</h3>
+            <p>Maintenance blackouts across the fleet</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>table</b>
+                  <strong>Maintenance table</strong>
+                  <span>Vehicle, title, dates, status</span>
+                </div>
+              
+            </div>
+          </article>
+        
+      </div>
+    </section>
+  
+    <section id="agent" class="group">
+      <div class="section-head">
+        <p>Agent Dashboard</p>
+        <h2>Agent Dashboard Wireframes</h2>
+      </div>
+      <div class="screen-grid">
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Agent Overview</h3>
+            <p>Fleet work and booking requests</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>tabs</b>
+                  <strong>Agent tabs</strong>
+                  <span>Overview, Add vehicle, Maintenance, Vehicles, Booking requests</span>
+                </div>
+              
+                <div class="block">
+                  <b>metrics</b>
+                  <strong>Agent metrics</strong>
+                  <span>Vehicles, available, pending bookings, maintenance</span>
+                </div>
+              
+                <div class="block">
+                  <b>cards</b>
+                  <strong>Recent requests</strong>
+                  <span>Booking summary cards and Add vehicle CTA</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Add Or Edit Vehicle</h3>
+            <p>Fleet entry form</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>form</b>
+                  <strong>Vehicle form</strong>
+                  <span>Name, category, type, location, prices, status, image upload</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Maintenance Blackout</h3>
+            <p>Block unavailable dates</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>form</b>
+                  <strong>Add maintenance</strong>
+                  <span>Vehicle, title, start/end datetime, status</span>
+                </div>
+              
+                <div class="block">
+                  <b>table</b>
+                  <strong>Maintenance history</strong>
+                  <span>Vehicle, title, dates, status</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Vehicles</h3>
+            <p>Edit or delete fleet records</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>table</b>
+                  <strong>Vehicle table</strong>
+                  <span>Image/name, category, type, location, prices, status, edit/delete</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Booking Requests</h3>
+            <p>Review documents and approve/reject customer requests</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>table</b>
+                  <strong>Booking request table</strong>
+                  <span>Customer, vehicle, dates, documents, status, approve/reject</span>
+                </div>
+              
+            </div>
+          </article>
+        
+      </div>
+    </section>
+  
+    <section id="payments" class="group">
+      <div class="section-head">
+        <p>Payments</p>
+        <h2>Payments Wireframes</h2>
+      </div>
+      <div class="screen-grid">
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Mock Khalti Checkout</h3>
+            <p>Assessment-only payment simulator</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>panel</b>
+                  <strong>Khalti card</strong>
+                  <span>Amount, booking, status, simulate success/failure actions</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Stripe Status</h3>
+            <p>Stripe checkout payment status</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>panel</b>
+                  <strong>Stripe status card</strong>
+                  <span>Status badge, booking details, retry/continue, history and dashboard links</span>
+                </div>
+              
+            </div>
+          </article>
+        
+          <article class="screen-card">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <h3>Khalti Status</h3>
+            <p>Mock gateway payment status</p>
+            <div class="blocks">
+              
+                <div class="block">
+                  <b>panel</b>
+                  <strong>Khalti status card</strong>
+                  <span>Provider, transaction, amount, retry, history and dashboard links</span>
+                </div>
+              
+            </div>
+          </article>
+        
+      </div>
+    </section>
+  
+    <section id="mobile" class="group">
+      <div class="section-head"><p>Responsive</p><h2>Mobile Reference Frames</h2></div>
+      <div class="mobile-row">
+        <article class="phone"><h3>Mobile Home</h3><p>Hero, browse CTA, stacked feature cards, rating panel</p><div></div><div></div><div></div></article><article class="phone"><h3>Mobile Vehicle Listing</h3><p>Filter stack, result count, single-column vehicle cards</p><div></div><div></div><div></div></article><article class="phone"><h3>Mobile Vehicle Detail</h3><p>Image, price summary, booking form, blackout, reviews</p><div></div><div></div><div></div></article><article class="phone"><h3>Mobile Login/Register</h3><p>Centered auth card with stacked inputs</p><div></div><div></div><div></div></article><article class="phone"><h3>Mobile Customer Dashboard</h3><p>Scrollable tabs, metrics, booking cards</p><div></div><div></div><div></div></article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

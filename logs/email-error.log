@@ -1,0 +1,3 @@
+2026-05-03 21:13:34 - SMTP is not configured. Update MAIL_USERNAME and MAIL_PASSWORD in includes/config.php.
+2026-05-03 21:16:27 - SMTP Error: Could not authenticate.
+2026-05-03 21:18:17 - SMTP is not configured. Update MAIL_USERNAME and MAIL_PASSWORD in includes/config.php.

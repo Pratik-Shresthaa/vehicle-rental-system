@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1448" height="3074" viewBox="0 0 1448 3074">
+  <rect width="100%" height="100%" fill="#eef1f5"/>
+  <text x="56" y="58" font-size="30" font-weight="800" fill="#111827">Customer Dashboard wireframes</text>
+  <text x="56" y="88" font-size="15" font-weight="400" fill="#667085">Import this SVG into Figma, then ungroup frames as needed.</text>
+  
+    <g transform="translate(56 122)">
+      <rect x="0" y="0" width="640" height="920" rx="10" fill="#f6f8fb" stroke="#aeb6c2" stroke-width="2"/>
+      
+    <rect x="0" y="0" width="640" height="86" fill="#ffffff" stroke="#d7dce3"/>
+    <rect x="48" y="24" width="92" height="36" rx="4" fill="#d9dee6"/>
+    <text x="158" y="47" font-size="22" font-weight="800" fill="#111827">Hyrox Rental</text>
+    <text x="120" y="48" font-size="16" fill="#4b5563">Vehicles</text>
+    <text x="210" y="48" font-size="16" fill="#4b5563">Dashboard</text>
+    <text x="320" y="48" font-size="16" fill="#4b5563">Notifications</text>
+    <text x="455" y="48" font-size="16" fill="#4b5563">Payments</text>
+    <text x="550" y="48" font-size="16" fill="#4b5563">Logout</text>
+    <text x="48" y="132" font-size="14" font-weight="700" fill="#667085">Customer Dashboard</text>
+    <text x="48" y="168" font-size="34" font-weight="800" fill="#101828">Customer Overview</text>
+  
+      <text x="48" y="206" font-size="16" font-weight="400" fill="#667085">Metrics and latest rental requests</text>
+  
+    <rect x="48" y="250" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="268" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="287" font-size="12" font-weight="700" fill="#4b5563">TABS</text>
+    <text x="66" y="322" font-size="20" font-weight="700" fill="#111827">Dashboard tabs</text>
+    <text x="66" y="358" font-size="15" font-weight="400" fill="#667085">Overview, My bookings, Reviews, Notifications</text>
+    <line x1="66" y1="372" x2="574" y2="372" stroke="#e5e7eb"/>
+    <rect x="66" y="384" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+    <rect x="48" y="432" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="450" width="76" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="469" font-size="12" font-weight="700" fill="#4b5563">METRICS</text>
+    <text x="66" y="504" font-size="20" font-weight="700" fill="#111827">Metric cards</text>
+    <text x="66" y="540" font-size="15" font-weight="400" fill="#667085">Bookings, active trips, pending requests, unread</text>
+<text x="66" y="561" font-size="15" font-weight="400" fill="#667085">notices</text>
+    <line x1="66" y1="554" x2="574" y2="554" stroke="#e5e7eb"/>
+    <rect x="66" y="566" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+    <rect x="48" y="614" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="632" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="651" font-size="12" font-weight="700" fill="#4b5563">CARDS</text>
+    <text x="66" y="686" font-size="20" font-weight="700" fill="#111827">Booking overview</text>
+    <text x="66" y="722" font-size="15" font-weight="400" fill="#667085">Recent booking summary cards and Manage bookings CTA</text>
+    <line x1="66" y1="736" x2="574" y2="736" stroke="#e5e7eb"/>
+    <rect x="66" y="748" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      <text x="48" y="878" font-size="13" fill="#667085">Desktop frame 1 of Customer Dashboard</text>
+    </g>
+    <g transform="translate(752 122)">
+      <rect x="0" y="0" width="640" height="920" rx="10" fill="#f6f8fb" stroke="#aeb6c2" stroke-width="2"/>
+      
+    <rect x="0" y="0" width="640" height="86" fill="#ffffff" stroke="#d7dce3"/>
+    <rect x="48" y="24" width="92" height="36" rx="4" fill="#d9dee6"/>
+    <text x="158" y="47" font-size="22" font-weight="800" fill="#111827">Hyrox Rental</text>
+    <text x="120" y="48" font-size="16" fill="#4b5563">Vehicles</text>
+    <text x="210" y="48" font-size="16" fill="#4b5563">Dashboard</text>
+    <text x="320" y="48" font-size="16" fill="#4b5563">Notifications</text>
+    <text x="455" y="48" font-size="16" fill="#4b5563">Payments</text>
+    <text x="550" y="48" font-size="16" fill="#4b5563">Logout</text>
+    <text x="48" y="132" font-size="14" font-weight="700" fill="#667085">Customer Dashboard</text>
+    <text x="48" y="168" font-size="34" font-weight="800" fill="#101828">My Bookings</text>
+  
+      <text x="48" y="206" font-size="16" font-weight="400" fill="#667085">Manage active and historical bookings</text>
+  
+    <rect x="48" y="250" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="268" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="287" font-size="12" font-weight="700" fill="#4b5563">LIST</text>
+    <text x="66" y="322" font-size="20" font-weight="700" fill="#111827">Booking rows</text>
+    <text x="66" y="358" font-size="15" font-weight="400" fill="#667085">Vehicle, dates, status, payment status, driver mode</text>
+    <line x1="66" y1="372" x2="574" y2="372" stroke="#e5e7eb"/>
+    <rect x="66" y="384" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+    <rect x="48" y="432" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="450" width="76" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="469" font-size="12" font-weight="700" fill="#4b5563">ACTIONS</text>
+    <text x="66" y="504" font-size="20" font-weight="700" fill="#111827">Booking actions</text>
+    <text x="66" y="540" font-size="15" font-weight="400" fill="#667085">Continue Stripe, Khalti, payment status, extend,</text>
+<text x="66" y="561" font-size="15" font-weight="400" fill="#667085">change, cancel</text>
+    <line x1="66" y1="554" x2="574" y2="554" stroke="#e5e7eb"/>
+    <rect x="66" y="566" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      <text x="48" y="878" font-size="13" fill="#667085">Desktop frame 2 of Customer Dashboard</text>
+    </g>
+    <g transform="translate(56 1098)">
+      <rect x="0" y="0" width="640" height="920" rx="10" fill="#f6f8fb" stroke="#aeb6c2" stroke-width="2"/>
+      
+    <rect x="0" y="0" width="640" height="86" fill="#ffffff" stroke="#d7dce3"/>
+    <rect x="48" y="24" width="92" height="36" rx="4" fill="#d9dee6"/>
+    <text x="158" y="47" font-size="22" font-weight="800" fill="#111827">Hyrox Rental</text>
+    <text x="120" y="48" font-size="16" fill="#4b5563">Vehicles</text>
+    <text x="210" y="48" font-size="16" fill="#4b5563">Dashboard</text>
+    <text x="320" y="48" font-size="16" fill="#4b5563">Notifications</text>
+    <text x="455" y="48" font-size="16" fill="#4b5563">Payments</text>
+    <text x="550" y="48" font-size="16" fill="#4b5563">Logout</text>
+    <text x="48" y="132" font-size="14" font-weight="700" fill="#667085">Customer Dashboard</text>
+    <text x="48" y="168" font-size="34" font-weight="800" fill="#101828">Reviews</text>
+  
+      <text x="48" y="206" font-size="16" font-weight="400" fill="#667085">Trip reviews and website rating</text>
+  
+    <rect x="48" y="250" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="268" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="287" font-size="12" font-weight="700" fill="#4b5563">CARDS</text>
+    <text x="66" y="322" font-size="20" font-weight="700" fill="#111827">Eligible trip reviews</text>
+    <text x="66" y="358" font-size="15" font-weight="400" fill="#667085">Rating and comment form after paid completed trips</text>
+    <line x1="66" y1="372" x2="574" y2="372" stroke="#e5e7eb"/>
+    <rect x="66" y="384" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+    <rect x="48" y="432" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="450" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="469" font-size="12" font-weight="700" fill="#4b5563">CARDS</text>
+    <text x="66" y="504" font-size="20" font-weight="700" fill="#111827">Submitted reviews</text>
+    <text x="66" y="540" font-size="15" font-weight="400" fill="#667085">Vehicle reviews already posted</text>
+    <line x1="66" y1="554" x2="574" y2="554" stroke="#e5e7eb"/>
+    <rect x="66" y="566" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+    <rect x="48" y="614" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="632" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="651" font-size="12" font-weight="700" fill="#4b5563">FORM</text>
+    <text x="66" y="686" font-size="20" font-weight="700" fill="#111827">Rate Hyrox Rental</text>
+    <text x="66" y="722" font-size="15" font-weight="400" fill="#667085">One website/service rating per user</text>
+    <line x1="66" y1="736" x2="574" y2="736" stroke="#e5e7eb"/>
+    <rect x="66" y="748" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      <text x="48" y="878" font-size="13" fill="#667085">Desktop frame 3 of Customer Dashboard</text>
+    </g>
+    <g transform="translate(752 1098)">
+      <rect x="0" y="0" width="640" height="920" rx="10" fill="#f6f8fb" stroke="#aeb6c2" stroke-width="2"/>
+      
+    <rect x="0" y="0" width="640" height="86" fill="#ffffff" stroke="#d7dce3"/>
+    <rect x="48" y="24" width="92" height="36" rx="4" fill="#d9dee6"/>
+    <text x="158" y="47" font-size="22" font-weight="800" fill="#111827">Hyrox Rental</text>
+    <text x="120" y="48" font-size="16" fill="#4b5563">Vehicles</text>
+    <text x="210" y="48" font-size="16" fill="#4b5563">Dashboard</text>
+    <text x="320" y="48" font-size="16" fill="#4b5563">Notifications</text>
+    <text x="455" y="48" font-size="16" fill="#4b5563">Payments</text>
+    <text x="550" y="48" font-size="16" fill="#4b5563">Logout</text>
+    <text x="48" y="132" font-size="14" font-weight="700" fill="#667085">Customer Dashboard</text>
+    <text x="48" y="168" font-size="34" font-weight="800" fill="#101828">Notifications</text>
+  
+      <text x="48" y="206" font-size="16" font-weight="400" fill="#667085">Booking, payment and reminder updates</text>
+  
+    <rect x="48" y="250" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="268" width="76" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="287" font-size="12" font-weight="700" fill="#4b5563">ACTIONS</text>
+    <text x="66" y="322" font-size="20" font-weight="700" fill="#111827">Bulk action</text>
+    <text x="66" y="358" font-size="15" font-weight="400" fill="#667085">Mark all read</text>
+    <line x1="66" y1="372" x2="574" y2="372" stroke="#e5e7eb"/>
+    <rect x="66" y="384" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+    <rect x="48" y="432" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="450" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="469" font-size="12" font-weight="700" fill="#4b5563">LIST</text>
+    <text x="66" y="504" font-size="20" font-weight="700" fill="#111827">Notification cards</text>
+    <text x="66" y="540" font-size="15" font-weight="400" fill="#667085">Unread/read badge, timestamp, type, individual mark</text>
+<text x="66" y="561" font-size="15" font-weight="400" fill="#667085">read</text>
+    <line x1="66" y1="554" x2="574" y2="554" stroke="#e5e7eb"/>
+    <rect x="66" y="566" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      <text x="48" y="878" font-size="13" fill="#667085">Desktop frame 4 of Customer Dashboard</text>
+    </g>
+    <g transform="translate(56 2074)">
+      <rect x="0" y="0" width="640" height="920" rx="10" fill="#f6f8fb" stroke="#aeb6c2" stroke-width="2"/>
+      
+    <rect x="0" y="0" width="640" height="86" fill="#ffffff" stroke="#d7dce3"/>
+    <rect x="48" y="24" width="92" height="36" rx="4" fill="#d9dee6"/>
+    <text x="158" y="47" font-size="22" font-weight="800" fill="#111827">Hyrox Rental</text>
+    <text x="120" y="48" font-size="16" fill="#4b5563">Vehicles</text>
+    <text x="210" y="48" font-size="16" fill="#4b5563">Dashboard</text>
+    <text x="320" y="48" font-size="16" fill="#4b5563">Notifications</text>
+    <text x="455" y="48" font-size="16" fill="#4b5563">Payments</text>
+    <text x="550" y="48" font-size="16" fill="#4b5563">Logout</text>
+    <text x="48" y="132" font-size="14" font-weight="700" fill="#667085">Customer Dashboard</text>
+    <text x="48" y="168" font-size="34" font-weight="800" fill="#101828">Payment History</text>
+  
+      <text x="48" y="206" font-size="16" font-weight="400" fill="#667085">Customer payments table</text>
+  
+    <rect x="48" y="250" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="268" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="287" font-size="12" font-weight="700" fill="#4b5563">TABLE</text>
+    <text x="66" y="322" font-size="20" font-weight="700" fill="#111827">Payments table</text>
+    <text x="66" y="358" font-size="15" font-weight="400" fill="#667085">Transaction, booking, amount, provider, status, View</text>
+<text x="66" y="379" font-size="15" font-weight="400" fill="#667085">CTA</text>
+    <line x1="66" y1="372" x2="574" y2="372" stroke="#e5e7eb"/>
+    <rect x="66" y="384" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      <text x="48" y="878" font-size="13" fill="#667085">Desktop frame 5 of Customer Dashboard</text>
+    </g>
+    <g transform="translate(752 2074)">
+      <rect x="0" y="0" width="640" height="920" rx="10" fill="#f6f8fb" stroke="#aeb6c2" stroke-width="2"/>
+      
+    <rect x="0" y="0" width="640" height="86" fill="#ffffff" stroke="#d7dce3"/>
+    <rect x="48" y="24" width="92" height="36" rx="4" fill="#d9dee6"/>
+    <text x="158" y="47" font-size="22" font-weight="800" fill="#111827">Hyrox Rental</text>
+    <text x="120" y="48" font-size="16" fill="#4b5563">Vehicles</text>
+    <text x="210" y="48" font-size="16" fill="#4b5563">Dashboard</text>
+    <text x="320" y="48" font-size="16" fill="#4b5563">Notifications</text>
+    <text x="455" y="48" font-size="16" fill="#4b5563">Payments</text>
+    <text x="550" y="48" font-size="16" fill="#4b5563">Logout</text>
+    <text x="48" y="132" font-size="14" font-weight="700" fill="#667085">Customer Dashboard</text>
+    <text x="48" y="168" font-size="34" font-weight="800" fill="#101828">Payment Status</text>
+  
+      <text x="48" y="206" font-size="16" font-weight="400" fill="#667085">Provider status summary and next actions</text>
+  
+    <rect x="48" y="250" width="544" height="160" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="66" y="268" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="78" y="287" font-size="12" font-weight="700" fill="#4b5563">PANEL</text>
+    <text x="66" y="322" font-size="20" font-weight="700" fill="#111827">Status panel</text>
+    <text x="66" y="358" font-size="15" font-weight="400" fill="#667085">Provider, amount, booking details, retry/continue</text>
+<text x="66" y="379" font-size="15" font-weight="400" fill="#667085">actions</text>
+    <line x1="66" y1="372" x2="574" y2="372" stroke="#e5e7eb"/>
+    <rect x="66" y="384" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      <text x="48" y="878" font-size="13" fill="#667085">Desktop frame 6 of Customer Dashboard</text>
+    </g>
+</svg>

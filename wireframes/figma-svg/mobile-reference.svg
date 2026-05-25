@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2202" height="930" viewBox="0 0 2202 930">
+  <rect width="100%" height="100%" fill="#eef1f5"/>
+  <text x="42" y="58" font-size="30" font-weight="800" fill="#111827">Mobile reference wireframes</text>
+  
+    <g transform="translate(42 108)">
+      <rect x="0" y="0" width="390" height="780" rx="28" fill="#f6f8fb" stroke="#aeb6c2" stroke-width="2"/>
+      <rect x="24" y="24" width="342" height="58" rx="8" fill="#ffffff" stroke="#d7dce3"/>
+      <rect x="42" y="43" width="68" height="20" rx="4" fill="#d9dee6"/>
+      <text x="124" y="58" font-size="15" font-weight="800" fill="#111827">Hyrox</text>
+      <text x="24" y="130" font-size="25" font-weight="800" fill="#101828">Mobile Home</text>
+      <text x="24" y="166" font-size="14" font-weight="400" fill="#667085">Hero, browse CTA, stacked feature</text>
+<text x="24" y="186" font-size="14" font-weight="400" fill="#667085">cards, rating panel</text>
+      
+    <rect x="24" y="220" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="238" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="257" font-size="12" font-weight="700" fill="#4b5563">MAIN</text>
+    <text x="42" y="292" font-size="20" font-weight="700" fill="#111827">Primary content</text>
+    <text x="42" y="328" font-size="15" font-weight="400" fill="#667085">Key content is stacked for narrow screens.</text>
+    <line x1="42" y1="312" x2="348" y2="312" stroke="#e5e7eb"/>
+    <rect x="42" y="324" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      
+    <rect x="24" y="372" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="390" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="409" font-size="12" font-weight="700" fill="#4b5563">FORM</text>
+    <text x="42" y="444" font-size="20" font-weight="700" fill="#111827">Controls</text>
+    <text x="42" y="480" font-size="15" font-weight="400" fill="#667085">Inputs, filters, or actions use full width.</text>
+    <line x1="42" y1="464" x2="348" y2="464" stroke="#e5e7eb"/>
+    <rect x="42" y="476" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      
+    <rect x="24" y="524" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="542" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="561" font-size="12" font-weight="700" fill="#4b5563">LIST</text>
+    <text x="42" y="596" font-size="20" font-weight="700" fill="#111827">Cards / rows</text>
+    <text x="42" y="632" font-size="15" font-weight="400" fill="#667085">Repeated content becomes a single column list.</text>
+    <line x1="42" y1="616" x2="348" y2="616" stroke="#e5e7eb"/>
+    <rect x="42" y="628" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+    </g>
+    <g transform="translate(474 108)">
+      <rect x="0" y="0" width="390" height="780" rx="28" fill="#f6f8fb" stroke="#aeb6c2" stroke-width="2"/>
+      <rect x="24" y="24" width="342" height="58" rx="8" fill="#ffffff" stroke="#d7dce3"/>
+      <rect x="42" y="43" width="68" height="20" rx="4" fill="#d9dee6"/>
+      <text x="124" y="58" font-size="15" font-weight="800" fill="#111827">Hyrox</text>
+      <text x="24" y="130" font-size="25" font-weight="800" fill="#101828">Mobile Vehicle Listing</text>
+      <text x="24" y="166" font-size="14" font-weight="400" fill="#667085">Filter stack, result count,</text>
+<text x="24" y="186" font-size="14" font-weight="400" fill="#667085">single-column vehicle cards</text>
+      
+    <rect x="24" y="220" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="238" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="257" font-size="12" font-weight="700" fill="#4b5563">MAIN</text>
+    <text x="42" y="292" font-size="20" font-weight="700" fill="#111827">Primary content</text>
+    <text x="42" y="328" font-size="15" font-weight="400" fill="#667085">Key content is stacked for narrow screens.</text>
+    <line x1="42" y1="312" x2="348" y2="312" stroke="#e5e7eb"/>
+    <rect x="42" y="324" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      
+    <rect x="24" y="372" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="390" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="409" font-size="12" font-weight="700" fill="#4b5563">FORM</text>
+    <text x="42" y="444" font-size="20" font-weight="700" fill="#111827">Controls</text>
+    <text x="42" y="480" font-size="15" font-weight="400" fill="#667085">Inputs, filters, or actions use full width.</text>
+    <line x1="42" y1="464" x2="348" y2="464" stroke="#e5e7eb"/>
+    <rect x="42" y="476" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      
+    <rect x="24" y="524" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="542" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="561" font-size="12" font-weight="700" fill="#4b5563">LIST</text>
+    <text x="42" y="596" font-size="20" font-weight="700" fill="#111827">Cards / rows</text>
+    <text x="42" y="632" font-size="15" font-weight="400" fill="#667085">Repeated content becomes a single column list.</text>
+    <line x1="42" y1="616" x2="348" y2="616" stroke="#e5e7eb"/>
+    <rect x="42" y="628" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+    </g>
+    <g transform="translate(906 108)">
+      <rect x="0" y="0" width="390" height="780" rx="28" fill="#f6f8fb" stroke="#aeb6c2" stroke-width="2"/>
+      <rect x="24" y="24" width="342" height="58" rx="8" fill="#ffffff" stroke="#d7dce3"/>
+      <rect x="42" y="43" width="68" height="20" rx="4" fill="#d9dee6"/>
+      <text x="124" y="58" font-size="15" font-weight="800" fill="#111827">Hyrox</text>
+      <text x="24" y="130" font-size="25" font-weight="800" fill="#101828">Mobile Vehicle Detail</text>
+      <text x="24" y="166" font-size="14" font-weight="400" fill="#667085">Image, price summary, booking form,</text>
+<text x="24" y="186" font-size="14" font-weight="400" fill="#667085">blackout, reviews</text>
+      
+    <rect x="24" y="220" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="238" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="257" font-size="12" font-weight="700" fill="#4b5563">MAIN</text>
+    <text x="42" y="292" font-size="20" font-weight="700" fill="#111827">Primary content</text>
+    <text x="42" y="328" font-size="15" font-weight="400" fill="#667085">Key content is stacked for narrow screens.</text>
+    <line x1="42" y1="312" x2="348" y2="312" stroke="#e5e7eb"/>
+    <rect x="42" y="324" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      
+    <rect x="24" y="372" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="390" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="409" font-size="12" font-weight="700" fill="#4b5563">FORM</text>
+    <text x="42" y="444" font-size="20" font-weight="700" fill="#111827">Controls</text>
+    <text x="42" y="480" font-size="15" font-weight="400" fill="#667085">Inputs, filters, or actions use full width.</text>
+    <line x1="42" y1="464" x2="348" y2="464" stroke="#e5e7eb"/>
+    <rect x="42" y="476" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      
+    <rect x="24" y="524" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="542" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="561" font-size="12" font-weight="700" fill="#4b5563">LIST</text>
+    <text x="42" y="596" font-size="20" font-weight="700" fill="#111827">Cards / rows</text>
+    <text x="42" y="632" font-size="15" font-weight="400" fill="#667085">Repeated content becomes a single column list.</text>
+    <line x1="42" y1="616" x2="348" y2="616" stroke="#e5e7eb"/>
+    <rect x="42" y="628" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+    </g>
+    <g transform="translate(1338 108)">
+      <rect x="0" y="0" width="390" height="780" rx="28" fill="#f6f8fb" stroke="#aeb6c2" stroke-width="2"/>
+      <rect x="24" y="24" width="342" height="58" rx="8" fill="#ffffff" stroke="#d7dce3"/>
+      <rect x="42" y="43" width="68" height="20" rx="4" fill="#d9dee6"/>
+      <text x="124" y="58" font-size="15" font-weight="800" fill="#111827">Hyrox</text>
+      <text x="24" y="130" font-size="25" font-weight="800" fill="#101828">Mobile Login/Register</text>
+      <text x="24" y="166" font-size="14" font-weight="400" fill="#667085">Centered auth card with stacked</text>
+<text x="24" y="186" font-size="14" font-weight="400" fill="#667085">inputs</text>
+      
+    <rect x="24" y="220" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="238" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="257" font-size="12" font-weight="700" fill="#4b5563">MAIN</text>
+    <text x="42" y="292" font-size="20" font-weight="700" fill="#111827">Primary content</text>
+    <text x="42" y="328" font-size="15" font-weight="400" fill="#667085">Key content is stacked for narrow screens.</text>
+    <line x1="42" y1="312" x2="348" y2="312" stroke="#e5e7eb"/>
+    <rect x="42" y="324" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      
+    <rect x="24" y="372" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="390" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="409" font-size="12" font-weight="700" fill="#4b5563">FORM</text>
+    <text x="42" y="444" font-size="20" font-weight="700" fill="#111827">Controls</text>
+    <text x="42" y="480" font-size="15" font-weight="400" fill="#667085">Inputs, filters, or actions use full width.</text>
+    <line x1="42" y1="464" x2="348" y2="464" stroke="#e5e7eb"/>
+    <rect x="42" y="476" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      
+    <rect x="24" y="524" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="542" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="561" font-size="12" font-weight="700" fill="#4b5563">LIST</text>
+    <text x="42" y="596" font-size="20" font-weight="700" fill="#111827">Cards / rows</text>
+    <text x="42" y="632" font-size="15" font-weight="400" fill="#667085">Repeated content becomes a single column list.</text>
+    <line x1="42" y1="616" x2="348" y2="616" stroke="#e5e7eb"/>
+    <rect x="42" y="628" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+    </g>
+    <g transform="translate(1770 108)">
+      <rect x="0" y="0" width="390" height="780" rx="28" fill="#f6f8fb" stroke="#aeb6c2" stroke-width="2"/>
+      <rect x="24" y="24" width="342" height="58" rx="8" fill="#ffffff" stroke="#d7dce3"/>
+      <rect x="42" y="43" width="68" height="20" rx="4" fill="#d9dee6"/>
+      <text x="124" y="58" font-size="15" font-weight="800" fill="#111827">Hyrox</text>
+      <text x="24" y="130" font-size="25" font-weight="800" fill="#101828">Mobile Customer</text>
+<text x="24" y="161" font-size="25" font-weight="800" fill="#101828">Dashboard</text>
+      <text x="24" y="166" font-size="14" font-weight="400" fill="#667085">Scrollable tabs, metrics, booking</text>
+<text x="24" y="186" font-size="14" font-weight="400" fill="#667085">cards</text>
+      
+    <rect x="24" y="220" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="238" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="257" font-size="12" font-weight="700" fill="#4b5563">MAIN</text>
+    <text x="42" y="292" font-size="20" font-weight="700" fill="#111827">Primary content</text>
+    <text x="42" y="328" font-size="15" font-weight="400" fill="#667085">Key content is stacked for narrow screens.</text>
+    <line x1="42" y1="312" x2="348" y2="312" stroke="#e5e7eb"/>
+    <rect x="42" y="324" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      
+    <rect x="24" y="372" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="390" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="409" font-size="12" font-weight="700" fill="#4b5563">FORM</text>
+    <text x="42" y="444" font-size="20" font-weight="700" fill="#111827">Controls</text>
+    <text x="42" y="480" font-size="15" font-weight="400" fill="#667085">Inputs, filters, or actions use full width.</text>
+    <line x1="42" y1="464" x2="348" y2="464" stroke="#e5e7eb"/>
+    <rect x="42" y="476" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+      
+    <rect x="24" y="524" width="342" height="130" rx="8" fill="#ffffff" stroke="#c9ced6" stroke-width="2"/>
+    <rect x="42" y="542" width="74" height="26" rx="13" fill="#eef0f3" stroke="#c9ced6"/>
+    <text x="54" y="561" font-size="12" font-weight="700" fill="#4b5563">LIST</text>
+    <text x="42" y="596" font-size="20" font-weight="700" fill="#111827">Cards / rows</text>
+    <text x="42" y="632" font-size="15" font-weight="400" fill="#667085">Repeated content becomes a single column list.</text>
+    <line x1="42" y1="616" x2="348" y2="616" stroke="#e5e7eb"/>
+    <rect x="42" y="628" width="170" height="10" rx="5" fill="#d9dee6"/>
+  
+    </g>
+</svg>
